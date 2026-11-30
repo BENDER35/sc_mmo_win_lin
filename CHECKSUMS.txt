@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+ef4c69ba72f84f870f5369a5d1a8e69c74da70ccd104f09610570d627cf222b6  sc_mmo_win_lin_v1.0.0.zip
+49f12b16238008177f1d29df8d1dc1ecef5e68c84958a1012d58eb285035a5aa  install_mmo.ps1
